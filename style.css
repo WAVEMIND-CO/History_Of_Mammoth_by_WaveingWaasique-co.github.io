@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f6f9;
+}
+
+/* Top Ribbon */
+.ribbon {
+    background-color: #0b1f3a;  /* Navy Blue */
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.ribbon img {
+    height: 45px;
+    margin-right: 15px;
+}
+
+.ribbon h1 {
+    font-size: 20px;
+    margin: 0;
+}
+
+/* Content Section */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    background: white;
+}
+
+.container img {
+    width: 100%;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+h2 {
+    margin-top: 30px;
+    color: #0b1f3a;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #0b1f3a;
+    color: white;
+    margin-top: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .ribbon h1 {
+        font-size: 16px;
+    }
+
+    .ribbon img {
+        height: 35px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+}
